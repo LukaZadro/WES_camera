@@ -1,0 +1,2 @@
+source C:/WES_camera/build/bootloader/gdbinit/symbols
+source C:/WES_camera/build/bootloader/gdbinit/connect

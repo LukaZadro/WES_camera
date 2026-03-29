@@ -1,0 +1,19 @@
+# PSRAM - required for camera frame buffers at VGA and above
+CONFIG_ESP32_SPIRAM_SUPPORT=y
+CONFIG_SPIRAM_USE_MALLOC=y
+CONFIG_SPIRAM_BOOT_INIT=y
+
+# OV2640 sensor support in esp32-camera component
+CONFIG_OV2640_SUPPORT=y
+
+# Flash size - AI-Thinker ESP32-CAM has 4MB flash
+CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
+
+# Larger partition table to fit the app
+CONFIG_PARTITION_TABLE_SINGLE_APP_LARGE=y
+
+# Main task stack - needs extra room for HTTP server init
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=8192
+
+# HTTP server tuning
+CONFIG_HTTPD_MAX_REQ_HDR_LEN=1024
