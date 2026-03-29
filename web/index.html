@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Video Chat App</title>
+    <script src="https://unpkg.com/mqtt/dist/mqtt.min.js"></script>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="main-container">
+    <div class="video-section">
+        <iframe src="http://172.16.55.200/stream" title="Video stream"></iframe>
+    </div>
+    
+    <div class="chat-section">
+        <div class="chat-header">Project Chat</div>
+        <div id="chat-messages"></div>
+        <form class="chat-input-area" id="chat-form">
+            <input type="text" id="message-input" placeholder="Type a message..." autocomplete="off">
+            <button type="submit">Send</button>
+        </form>
+    </div>
+</div>
+<script src="logic.js"></script>
+</body>
+</html>
